@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env/
+
+# Mac system files
+.DS_Store
+
+# Data files
+data/raw/                    # Raw data - too large, keep local
+data/processed/*.csv         # Generated CSV files - can be recreated
+
+# Model files (large binary files)
+models/**/*.pth              # PyTorch model weights - too large
+models/**/*.json             # Training history - can be regenerated
+
+# Figure files (generated outputs)
+figures/**/*.png             # Plot images - can be regenerated
+
+# Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+# Virtual environments
+.venv/
+.venv_test/
+venv/
+env/
+ENV/
